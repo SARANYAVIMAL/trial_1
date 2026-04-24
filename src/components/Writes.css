@@ -1,0 +1,88 @@
+.login-container
+{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url("D:\PYTHON FULL STACK\PROJECTS\TRIAL\trial_1\src\assets\image1.png") no-repeat center center/cover;
+}
+.login-card {
+  width: 350px;
+  padding: 25px;
+  border-radius: 15px;
+
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  text-align: center;
+}
+.login-card h2 {
+  margin-bottom: 5px;
+}
+
+.login-card p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* Form inputs */
+form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+label {
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+input {
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+.forgot {
+  text-align: right;
+  margin-top: 5px;
+}
+
+.forgot a {
+  font-size: 12px;
+  color: red;
+  text-decoration: none;
+}
+
+/* Login button */
+button {
+  margin-top: 15px;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  background-color: #ff5a5f;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+.register {
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.register span {
+  color: red;
+  cursor: pointer;
+}
+
+/* Google button */
+.google-btn {
+  margin-top: 10px;
+  padding: 10px;
+  background: white;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+}
